@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nudge Simulators — all branches</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+         background:#F5F0EB; color:#111827; padding:40px 32px; line-height:1.5; }
+  .wrap { max-width:1100px; margin:0 auto; }
+  h1 { font-size:26px; font-weight:800; letter-spacing:-0.5px; margin-bottom:6px; }
+  .sub { color:#6B7280; font-size:14px; margin-bottom:32px; }
+  .branch { background:#fff; border:1px solid #E5DDD4; border-radius:12px;
+            padding:20px 24px; margin-bottom:16px; box-shadow:0 1px 3px rgba(0,0,0,.04); }
+  .bname { font-family:'SF Mono', ui-monospace, monospace; font-size:14px; font-weight:600; }
+  .tag { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px;
+         border-radius:999px; margin-left:8px; vertical-align:middle; }
+  .live { background:#DCFCE7; color:#166534; }
+  .head { background:#EDE9FE; color:#5B21B6; }
+  .old  { background:#F3F4F6; color:#6B7280; }
+  .links { margin-top:12px; display:flex; flex-wrap:wrap; gap:10px; }
+  a.btn { display:inline-block; text-decoration:none; font-size:13px; font-weight:500;
+          padding:7px 14px; border-radius:8px; border:1px solid #E5DDD4;
+          background:#FAF8F5; color:#111827; }
+  a.btn:hover { background:#111827; color:#fff; border-color:#111827; }
+  a.btn.primary { background:#111827; color:#fff; border-color:#111827; }
+  a.btn.primary:hover { opacity:.85; }
+  .note { font-size:12px; color:#9CA3AF; margin-top:10px; }
+  h2 { font-size:15px; font-weight:700; margin:32px 0 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Nudge Simulators</h1>
+  <p class="sub">Every simulator in <a href="https://github.com/tejasdua143/nudge-system-design" style="color:inherit">tejasdua143/nudge-system-design</a>, pulled from all 5 remote branches and published side by side. Each branch's copy of <code>simulator/index.html</code> is a different file.</p>
+
+  <div class="branch" style="border-color:#C4B5FD; background:#FBFAFF">
+    <span class="bname">Flow &amp; logic walkthrough</span>
+    <div class="links">
+      <a class="btn primary" href="flow.html">How the nudge engine decides →</a>
+    </div>
+    <p class="note">The 8-stage pipeline, the scoring math, and a live playground running the real weight maps.</p>
+  </div>
+
+  <div class="branch">
+    <span class="bname">main</span><span class="tag head">HEAD</span>
+    <div class="links">
+      <a class="btn primary" href="main/simulator/index.html">Simulator</a>
+      <a class="btn" href="main/simulator/randomizer.html">Randomizer</a>
+    </div>
+  </div>
+
+  <div class="branch">
+    <span class="bname">gh-pages</span><span class="tag live">deployed</span>
+    <div class="links">
+      <a class="btn primary" href="gh-pages/simulator/index.html">Simulator</a>
+      <a class="btn" href="gh-pages/simulator/randomizer.html">Randomizer</a>
+    </div>
+    <p class="note">Randomizer here is byte-identical to the one on feature/remove-gen-speed-pres-refresh.</p>
+  </div>
+
+  <div class="branch">
+    <span class="bname">feature/remove-gen-speed-pres-refresh</span>
+    <div class="links">
+      <a class="btn primary" href="feature-remove-gen-speed-pres-refresh/simulator/index.html">Simulator</a>
+      <a class="btn" href="feature-remove-gen-speed-pres-refresh/simulator/randomizer.html">Randomizer</a>
+    </div>
+  </div>
+
+  <div class="branch">
+    <span class="bname">experiment/frontend-integration</span>
+    <div class="links">
+      <a class="btn primary" href="experiment-frontend-integration/simulator/index.html">Simulator</a>
+    </div>
+    <p class="note">No randomizer on this branch.</p>
+  </div>
+
+  <div class="branch">
+    <span class="bname">archive/v1</span><span class="tag old">archive</span>
+    <div class="links">
+      <a class="btn primary" href="archive-v1/simulator/index.html">Simulator</a>
+      <a class="btn" href="archive-v1/simulator/randomizer.html">Randomizer</a>
+    </div>
+  </div>
+
+  <h2>v1 archive (older standalone simulators, same on every branch that has them)</h2>
+  <div class="branch">
+    <div class="links">
+      <a class="btn" href="archive-v1/v1-archive/nudge-simulator.html">Nudge simulator</a>
+      <a class="btn" href="archive-v1/v1-archive/nudge-editor-simulator.html">Nudge editor</a>
+      <a class="btn" href="archive-v1/v1-archive/milestone-simulator.html">Milestone simulator</a>
+      <a class="btn" href="archive-v1/v1-archive/nudge-matrix.html">Nudge matrix</a>
+      <a class="btn" href="archive-v1/v1-archive/copy-rater.html">Copy rater</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
